@@ -1,0 +1,30 @@
+{
+    "script_path": "./Frontend.py",
+    "pid_file": "./pid.txt",
+    "python_cmd": "python3",
+    "spawn_count": 2,
+    "window": {
+        "title": "Hydra",
+        "topmost": true,
+        "width": 400,
+        "height": 150,
+        "padding": 10,
+        "element_padding": 5
+    },
+    "image": {
+        "path": "image.png",
+        "size": 100
+    },
+    "text": {
+        "content": "Cut off one head two more grow back",
+        "font_family": "Arial",
+        "font_size": 16
+    },
+    "logging": {
+        "min_level": "DEBUG",
+        "backend_log_file": "./hydra.log",
+        "frontend_log_file": "./hydra_frontend.log",
+        "date_format": "%Y-%m-%d %H:%M:%S",
+        "format": "[%(asctime)s] [%(levelname)-5s] %(message)s"
+    }
+}
