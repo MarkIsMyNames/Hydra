@@ -7,13 +7,18 @@
 #include <time.h>
 #include <unistd.h>
 
-#define BUFFER_SIZE      256                // General purpose buffer
-#define JSON_BUFFER_SIZE 4096               // Buffer for entire config.json
-#define TIMESTAMP_SIZE   32                 // Buffer for formatted timestamps
-#define JSON_FILE_LOCATION "./config.json"  // Location of JSON
+//Basic constants needed to load config
+#define BUFFER_SIZE             256                 // General purpose buffer
+#define SMALL_BUFFER_JSON       16                  // Longest the spawn_counts and log levels Strings can be
+#define JSON_BUFFER_SIZE        4096                // Buffer for entire config.json
+#define TIMESTAMP_SIZE          32                  // Buffer for formatted timestamps
+#define JSON_FILE_LOCATION      "./config.json"     // Location of JSON
+#define NULL_BYTE               '\0'                // Indicate the end of a string
+#define DATE_FORMAT_LENGTH      64
+#define LOG_LEVELS_NAME         { "DEBUG", "INFO", "WARN", "ERROR", "CRITICAL" }
 
 // Log levels
-typedef enum { LOG_DEBUG, LOG_INFO, LOG_WARN, LOG_ERROR } LogLevel;
+typedef enum { LOG_DEBUG, LOG_INFO, LOG_WARN, LOG_ERROR, LOG_CRITICAL } LogLevel;
 
 // Config loaded
 typedef struct {
@@ -21,14 +26,14 @@ typedef struct {
     char pid_file[BUFFER_SIZE];
     char log_file[BUFFER_SIZE];
     char python_cmd[BUFFER_SIZE];   // Python interpreter command
-    char date_format[64];           // Log timestamp format
+    char date_format[DATE_FORMAT_LENGTH];
     int spawn_count;                // Number of instances to spawn
     LogLevel min_log_level;         // Minimum level to log
 } Config;
 
 static Config config;
 static pthread_mutex_t log_mutex = PTHREAD_MUTEX_INITIALIZER;
-static const char* log_level_names[] = { "DEBUG", "INFO", "WARN", "ERROR" };
+static const char* log_level_names[] = LOG_LEVELS_NAME;
 
 // Ignore termination signals
 static const struct sigaction sig_ignore = {
@@ -43,23 +48,23 @@ static int json_get(const char* json, const char* key, char* out, const size_t o
     snprintf(pattern, sizeof(pattern), "\"%s\"", key);
 
     // Find the key in JSON
-    const char* pos = strstr(json, pattern); // Search for first location of the key
-    if (!pos) return 0;
+    const char* file_position = strstr(json, pattern); // Search for first location of the key
+    if (!file_position) return 0;
 
     // Skip past key to the colon separator
-    pos = strchr(pos, ':');
-    if (!pos) return 0;
+    file_position = strchr(file_position, ':');
+    if (!file_position) return 0;
 
     // Skip colon, whitespace, and opening quote if present
-    while (*pos && (*pos == ':' || *pos == ' ' || *pos == '"')) pos++;
-    if (!*pos) return 0;
+    while (*file_position && (*file_position == ':' || *file_position == ' ' || *file_position == '"')) file_position++;
+    if (!*file_position) return 0;
 
     // Copy value until we hit a delimiter (quote, comma, newline, or brace)
-    size_t i = 0;
-    while (*pos && *pos != '"' && *pos != ',' && *pos != '\n' && *pos != '}' && i < out_size - 1) {
-        out[i++] = *pos++;
+    size_t iterator = 0;
+    while (*file_position && *file_position != '"' && *file_position != ',' && *file_position != '\n' && *file_position != '}' && iterator < out_size - 1) {
+        out[iterator++] = *file_position++;
     }
-    out[i] = '\0';
+    out[iterator] = NULL_BYTE ;
     return 1;
 }
 
@@ -71,7 +76,7 @@ static int load_config(const char* path) {
     // Read entire file into buffer
     char buffer[JSON_BUFFER_SIZE];
     const size_t len = fread(buffer, 1, sizeof(buffer) - 1, file);
-    buffer[len] = '\0';
+    buffer[len] = NULL_BYTE;
     fclose(file);
 
     // Parse string values
@@ -82,17 +87,18 @@ static int load_config(const char* path) {
     json_get(buffer, "date_format", config.date_format, sizeof(config.date_format));
 
     // Parse integer value
-    char spawn_str[16] = "";
+    char spawn_str[SMALL_BUFFER_JSON] = "";
     json_get(buffer, "spawn_count", spawn_str, sizeof(spawn_str));
     config.spawn_count = (int)strtol(spawn_str, NULL, 10); //convert string to int, safer than atoi which undefined behavior for invalid input
 
     // Parse log level
-    char level_str[16] = "";
+    char level_str[SMALL_BUFFER_JSON] = "";
     json_get(buffer, "min_level", level_str, sizeof(level_str));
     if (strcmp(level_str, "DEBUG") == 0) config.min_log_level = LOG_DEBUG;
     else if (strcmp(level_str, "INFO") == 0) config.min_log_level = LOG_INFO;
     else if (strcmp(level_str, "WARN") == 0) config.min_log_level = LOG_WARN;
     else if (strcmp(level_str, "ERROR") == 0) config.min_log_level = LOG_ERROR;
+    else if (strcmp(level_str, "CRITICAL") == 0) config.min_log_level = LOG_CRITICAL;
 
     return 1;
 }
@@ -191,7 +197,7 @@ static void* hydra_spawn(void* arg) {
     return NULL;
 }
 
-int main(void) {
+int main() {
     // Load config
     if (!load_config(JSON_FILE_LOCATION)) {
         fprintf(stderr, "Error: Could not load config.json\n");

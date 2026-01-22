@@ -1,5 +1,5 @@
 {
-    "script_path": "./Frontend.py",
+    "script_path": "./frontend.py",
     "pid_file": "./pid.txt",
     "python_cmd": "python3",
     "spawn_count": 2,
@@ -21,7 +21,7 @@
         "font_size": 16
     },
     "logging": {
-        "min_level": "DEBUG",
+        "min_level": "WARN",
         "backend_log_file": "./hydra.log",
         "frontend_log_file": "./hydra_frontend.log",
         "date_format": "%Y-%m-%d %H:%M:%S",

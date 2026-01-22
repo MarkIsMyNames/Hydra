@@ -4,6 +4,6 @@ project(Hydra C)
 set(CMAKE_C_STANDARD 11)
 
 add_executable(Hydra
-        "Hydra Start.c")
+        start_hydra.c)
 
 target_link_libraries(Hydra pthread)
