@@ -1,803 +1,96 @@
-[2026-01-19 02:49:59] [INFO ] === Frontend started ===
-[2026-01-19 02:49:59] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:49:59] [DEBUG] Creating main window
-[2026-01-19 02:50:00] [DEBUG] Window position randomized to (1353, 130)
-[2026-01-19 02:50:00] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:00] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:00] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:00] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:00] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:00] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:02] [INFO ] === Frontend exited ===
-[2026-01-19 02:50:02] [INFO ] === Frontend started ===
-[2026-01-19 02:50:02] [INFO ] === Frontend started ===
-[2026-01-19 02:50:02] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:50:02] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:50:02] [DEBUG] Creating main window
-[2026-01-19 02:50:02] [DEBUG] Creating main window
-[2026-01-19 02:50:02] [DEBUG] Window position randomized to (601, 551)
-[2026-01-19 02:50:02] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:02] [DEBUG] Window position randomized to (466, 695)
-[2026-01-19 02:50:02] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:02] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:02] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:02] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:02] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:02] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:02] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:02] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:02] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:02] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:02] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:05] [INFO ] === Frontend exited ===
-[2026-01-19 02:50:05] [INFO ] === Frontend exited ===
-[2026-01-19 02:50:05] [INFO ] === Frontend started ===
-[2026-01-19 02:50:05] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:50:05] [DEBUG] Creating main window
-[2026-01-19 02:50:05] [INFO ] === Frontend started ===
-[2026-01-19 02:50:05] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:50:05] [DEBUG] Creating main window
-[2026-01-19 02:50:05] [INFO ] === Frontend started ===
-[2026-01-19 02:50:05] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:50:05] [DEBUG] Creating main window
-[2026-01-19 02:50:05] [INFO ] === Frontend started ===
-[2026-01-19 02:50:05] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:50:05] [DEBUG] Creating main window
-[2026-01-19 02:50:05] [DEBUG] Window position randomized to (94, 407)
-[2026-01-19 02:50:05] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:05] [DEBUG] Window position randomized to (896, 893)
-[2026-01-19 02:50:05] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:05] [DEBUG] Window position randomized to (1195, 307)
-[2026-01-19 02:50:05] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:05] [DEBUG] Window position randomized to (1491, 816)
-[2026-01-19 02:50:05] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:05] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:05] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:05] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:50:05] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:50:05] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:05] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:05] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:50:05] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:05] [INFO ] Window ready, entering main loop
-[2026-01-19 02:50:29] [INFO ] === Frontend exited ===
-[2026-01-19 02:50:29] [INFO ] === Frontend exited ===
-[2026-01-19 02:50:29] [INFO ] === Frontend exited ===
-[2026-01-19 02:50:29] [INFO ] === Frontend exited ===
-[2026-01-19 02:57:28] [INFO ] === Frontend started ===
-[2026-01-19 02:57:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 02:57:28] [DEBUG] Creating main window
-[2026-01-19 02:57:28] [DEBUG] Window position randomized to (583, 786)
-[2026-01-19 02:57:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 02:57:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 02:57:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 02:57:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 02:57:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 02:57:28] [INFO ] Window ready, entering main loop
-[2026-01-19 02:57:42] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:12] [INFO ] === Frontend started ===
-[2026-01-19 10:55:12] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:12] [DEBUG] Creating main window
-[2026-01-19 10:55:12] [DEBUG] Window position randomized to (1021, 918)
-[2026-01-19 10:55:12] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:12] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:12] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:12] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:12] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:12] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:14] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:14] [INFO ] === Frontend started ===
-[2026-01-19 10:55:14] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:14] [DEBUG] Creating main window
-[2026-01-19 10:55:14] [INFO ] === Frontend started ===
-[2026-01-19 10:55:14] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:14] [DEBUG] Creating main window
-[2026-01-19 10:55:15] [DEBUG] Window position randomized to (1388, 368)
-[2026-01-19 10:55:15] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:15] [DEBUG] Window position randomized to (154, 615)
-[2026-01-19 10:55:15] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:15] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:15] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:15] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:15] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:15] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:15] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:15] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:15] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:15] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:15] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:16] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:16] [INFO ] === Frontend started ===
-[2026-01-19 10:55:16] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:16] [DEBUG] Creating main window
-[2026-01-19 10:55:16] [INFO ] === Frontend started ===
-[2026-01-19 10:55:16] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:16] [DEBUG] Creating main window
-[2026-01-19 10:55:17] [DEBUG] Window position randomized to (1466, 161)
-[2026-01-19 10:55:17] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:17] [DEBUG] Window position randomized to (1022, 484)
-[2026-01-19 10:55:17] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:17] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:17] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:17] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:17] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:17] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:17] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:17] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:17] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:17] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:17] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:19] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:19] [INFO ] === Frontend started ===
-[2026-01-19 10:55:19] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:19] [DEBUG] Creating main window
-[2026-01-19 10:55:19] [INFO ] === Frontend started ===
-[2026-01-19 10:55:19] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:19] [DEBUG] Creating main window
-[2026-01-19 10:55:19] [DEBUG] Window position randomized to (346, 114)
-[2026-01-19 10:55:19] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:19] [DEBUG] Window position randomized to (150, 290)
-[2026-01-19 10:55:19] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:19] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:19] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:19] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:19] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:19] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:19] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:19] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:19] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:19] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:20] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:22] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:22] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:22] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:22] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [INFO ] === Frontend started ===
-[2026-01-19 10:55:22] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:22] [DEBUG] Creating main window
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (121, 548)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (1328, 353)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (1313, 570)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (911, 123)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (273, 859)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (724, 462)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (871, 867)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [DEBUG] Window position randomized to (156, 223)
-[2026-01-19 10:55:22] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:22] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:22] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:22] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:22] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:22] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:23] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:23] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:23] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:27] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [INFO ] === Frontend started ===
-[2026-01-19 10:55:28] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:28] [DEBUG] Creating main window
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (623, 774)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (534, 340)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (932, 566)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (202, 581)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (1005, 292)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (418, 29)
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (1330, 7)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (1443, 917)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (1390, 732)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (755, 560)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (1303, 397)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (657, 736)
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (475, 654)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (421, 656)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:28] [DEBUG] Window position randomized to (780, 838)
-[2026-01-19 10:55:28] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:28] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [DEBUG] Window position randomized to (1126, 816)
-[2026-01-19 10:55:29] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:29] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:29] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:29] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:31] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:31] [INFO ] === Frontend started ===
-[2026-01-19 10:55:31] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:31] [DEBUG] Creating main window
-[2026-01-19 10:55:31] [INFO ] === Frontend started ===
-[2026-01-19 10:55:31] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:31] [DEBUG] Creating main window
-[2026-01-19 10:55:31] [DEBUG] Window position randomized to (1076, 670)
-[2026-01-19 10:55:31] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:31] [DEBUG] Window position randomized to (810, 66)
-[2026-01-19 10:55:31] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:31] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:31] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:31] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:31] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:31] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:31] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:31] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:31] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:31] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:31] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:33] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:33] [INFO ] === Frontend started ===
-[2026-01-19 10:55:33] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:33] [DEBUG] Creating main window
-[2026-01-19 10:55:33] [INFO ] === Frontend started ===
-[2026-01-19 10:55:33] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:33] [DEBUG] Creating main window
-[2026-01-19 10:55:33] [DEBUG] Window position randomized to (641, 215)
-[2026-01-19 10:55:33] [DEBUG] Window position randomized to (643, 45)
-[2026-01-19 10:55:33] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:33] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:33] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:33] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:33] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:33] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:33] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:33] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:33] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:33] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:33] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:33] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:35] [INFO ] === Frontend exited ===
-[2026-01-19 10:55:35] [INFO ] === Frontend started ===
-[2026-01-19 10:55:35] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:35] [DEBUG] Creating main window
-[2026-01-19 10:55:35] [INFO ] === Frontend started ===
-[2026-01-19 10:55:35] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 10:55:35] [DEBUG] Creating main window
-[2026-01-19 10:55:35] [DEBUG] Window position randomized to (1474, 318)
-[2026-01-19 10:55:35] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:35] [DEBUG] Window position randomized to (284, 326)
-[2026-01-19 10:55:35] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 10:55:35] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:35] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:35] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 10:55:35] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 10:55:35] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:35] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 10:55:35] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:35] [INFO ] Image loaded successfully: image.png
-[2026-01-19 10:55:35] [INFO ] Window ready, entering main loop
-[2026-01-19 10:55:35] [INFO ] Window ready, entering main loop
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 10:56:07] [INFO ] === Frontend exited ===
-[2026-01-19 14:11:46] [INFO ] === Frontend started ===
-[2026-01-19 14:11:46] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:11:46] [DEBUG] Creating main window
-[2026-01-19 14:11:47] [DEBUG] Window position randomized to (1297, 549)
-[2026-01-19 14:11:47] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:11:47] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:11:47] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:11:47] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:11:47] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:11:47] [INFO ] Window ready, entering main loop
-[2026-01-19 14:12:01] [INFO ] === Frontend exited ===
-[2026-01-19 14:34:01] [INFO ] === Frontend started ===
-[2026-01-19 14:34:01] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:34:01] [DEBUG] Creating main window
-[2026-01-19 14:34:02] [DEBUG] Window position randomized to (1007, 735)
-[2026-01-19 14:34:02] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:34:02] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:34:02] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:34:02] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:34:02] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:34:02] [INFO ] Window ready, entering main loop
-[2026-01-19 14:34:03] [INFO ] === Frontend exited ===
-[2026-01-19 14:34:03] [INFO ] === Frontend started ===
-[2026-01-19 14:34:03] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:34:03] [DEBUG] Creating main window
-[2026-01-19 14:34:03] [INFO ] === Frontend started ===
-[2026-01-19 14:34:03] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:34:03] [DEBUG] Creating main window
-[2026-01-19 14:34:04] [DEBUG] Window position randomized to (1208, 456)
-[2026-01-19 14:34:04] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:34:04] [DEBUG] Window position randomized to (567, 679)
-[2026-01-19 14:34:04] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:34:04] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:34:04] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:34:04] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:34:04] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:34:04] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:34:04] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:34:04] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:34:04] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:34:04] [INFO ] Window ready, entering main loop
-[2026-01-19 14:34:04] [INFO ] Window ready, entering main loop
-[2026-01-19 14:34:18] [INFO ] === Frontend exited ===
-[2026-01-19 14:34:18] [INFO ] === Frontend exited ===
-[2026-01-19 14:39:42] [INFO ] === Frontend started ===
-[2026-01-19 14:39:42] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:39:42] [DEBUG] Creating main window
-[2026-01-19 14:39:42] [DEBUG] Window position randomized to (822, 822)
-[2026-01-19 14:39:42] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:39:42] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:39:42] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:39:42] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:39:42] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:39:42] [INFO ] Window ready, entering main loop
-[2026-01-19 14:39:45] [INFO ] === Frontend exited ===
-[2026-01-19 14:39:45] [INFO ] === Frontend started ===
-[2026-01-19 14:39:45] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:39:45] [DEBUG] Creating main window
-[2026-01-19 14:39:45] [INFO ] === Frontend started ===
-[2026-01-19 14:39:45] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 14:39:45] [DEBUG] Creating main window
-[2026-01-19 14:39:45] [DEBUG] Window position randomized to (184, 456)
-[2026-01-19 14:39:45] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:39:45] [DEBUG] Window position randomized to (213, 215)
-[2026-01-19 14:39:45] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 14:39:45] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:39:45] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:39:45] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 14:39:45] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 14:39:45] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:39:45] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 14:39:45] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:39:45] [INFO ] Image loaded successfully: image.png
-[2026-01-19 14:39:45] [INFO ] Window ready, entering main loop
-[2026-01-19 14:39:45] [INFO ] Window ready, entering main loop
-[2026-01-19 14:40:01] [INFO ] === Frontend exited ===
-[2026-01-19 14:40:01] [INFO ] === Frontend exited ===
-[2026-01-19 15:20:41] [INFO ] === Frontend started ===
-[2026-01-19 15:20:41] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 15:20:41] [DEBUG] Creating main window
-[2026-01-19 15:20:41] [DEBUG] Window position randomized to (1118, 610)
-[2026-01-19 15:20:41] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 15:20:41] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 15:20:41] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 15:20:41] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 15:20:41] [INFO ] Image loaded successfully: image.png
-[2026-01-19 15:20:41] [INFO ] Window ready, entering main loop
-[2026-01-19 15:20:43] [INFO ] === Frontend exited ===
-[2026-01-19 15:20:43] [INFO ] === Frontend started ===
-[2026-01-19 15:20:43] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 15:20:43] [DEBUG] Creating main window
-[2026-01-19 15:20:43] [INFO ] === Frontend started ===
-[2026-01-19 15:20:43] [DEBUG] Loaded configuration from ./config.json
-[2026-01-19 15:20:43] [DEBUG] Creating main window
-[2026-01-19 15:20:44] [DEBUG] Window position randomized to (247, 311)
-[2026-01-19 15:20:44] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 15:20:44] [DEBUG] Window position randomized to (1461, 264)
-[2026-01-19 15:20:44] [DEBUG] Loading image from image.png with size 100
-[2026-01-19 15:20:44] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 15:20:44] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 15:20:44] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-19 15:20:44] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 15:20:44] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-19 15:20:44] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-19 15:20:44] [INFO ] Image loaded successfully: image.png
-[2026-01-19 15:20:44] [INFO ] Image loaded successfully: image.png
-[2026-01-19 15:20:44] [INFO ] Window ready, entering main loop
-[2026-01-19 15:20:44] [INFO ] Window ready, entering main loop
-[2026-01-19 15:20:57] [INFO ] === Frontend exited ===
-[2026-01-19 15:20:57] [INFO ] === Frontend exited ===
-[2026-01-21 09:44:42] [INFO ] === Frontend started ===
-[2026-01-21 09:44:42] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:44:42] [DEBUG] Creating main window
-[2026-01-21 09:44:42] [DEBUG] Window position randomized to (301, 912)
-[2026-01-21 09:44:42] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:44:42] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:44:42] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:44:42] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:44:42] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:44:42] [INFO ] Window ready, entering main loop
-[2026-01-21 09:44:44] [INFO ] === Frontend exited ===
-[2026-01-21 09:44:45] [INFO ] === Frontend started ===
-[2026-01-21 09:44:45] [INFO ] === Frontend started ===
-[2026-01-21 09:44:45] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:44:45] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:44:45] [DEBUG] Creating main window
-[2026-01-21 09:44:45] [DEBUG] Creating main window
-[2026-01-21 09:44:45] [DEBUG] Window position randomized to (1021, 148)
-[2026-01-21 09:44:45] [DEBUG] Window position randomized to (244, 45)
-[2026-01-21 09:44:45] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:44:45] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:44:45] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:44:45] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:44:45] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:44:45] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:44:45] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:44:45] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:44:45] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:44:45] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:44:45] [INFO ] Window ready, entering main loop
-[2026-01-21 09:44:45] [INFO ] Window ready, entering main loop
-[2026-01-21 09:45:10] [INFO ] === Frontend exited ===
-[2026-01-21 09:45:10] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:43] [INFO ] === Frontend started ===
-[2026-01-21 09:50:43] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:43] [DEBUG] Creating main window
-[2026-01-21 09:50:44] [DEBUG] Window position randomized to (534, 801)
-[2026-01-21 09:50:44] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:44] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:44] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:44] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:44] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:44] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:45] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:45] [INFO ] === Frontend started ===
-[2026-01-21 09:50:45] [INFO ] === Frontend started ===
-[2026-01-21 09:50:45] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:45] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:45] [DEBUG] Creating main window
-[2026-01-21 09:50:45] [DEBUG] Creating main window
-[2026-01-21 09:50:45] [DEBUG] Window position randomized to (1118, 292)
-[2026-01-21 09:50:45] [DEBUG] Window position randomized to (532, 520)
-[2026-01-21 09:50:45] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:45] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:45] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:45] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:45] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:45] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:45] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:45] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:45] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:45] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:45] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:45] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:47] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:47] [INFO ] === Frontend started ===
-[2026-01-21 09:50:47] [INFO ] === Frontend started ===
-[2026-01-21 09:50:47] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:47] [DEBUG] Creating main window
-[2026-01-21 09:50:47] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:47] [DEBUG] Creating main window
-[2026-01-21 09:50:47] [DEBUG] Window position randomized to (1267, 559)
-[2026-01-21 09:50:47] [DEBUG] Window position randomized to (88, 257)
-[2026-01-21 09:50:47] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:47] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:47] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:47] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:47] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:47] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:47] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:47] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:47] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:47] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:47] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:47] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:48] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:48] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:48] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:49] [INFO ] === Frontend started ===
-[2026-01-21 09:50:49] [INFO ] === Frontend started ===
-[2026-01-21 09:50:49] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:49] [DEBUG] Creating main window
-[2026-01-21 09:50:49] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:49] [DEBUG] Creating main window
-[2026-01-21 09:50:49] [INFO ] === Frontend started ===
-[2026-01-21 09:50:49] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:49] [DEBUG] Creating main window
-[2026-01-21 09:50:49] [INFO ] === Frontend started ===
-[2026-01-21 09:50:49] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:49] [DEBUG] Creating main window
-[2026-01-21 09:50:49] [INFO ] === Frontend started ===
-[2026-01-21 09:50:49] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:49] [DEBUG] Creating main window
-[2026-01-21 09:50:49] [INFO ] === Frontend started ===
-[2026-01-21 09:50:49] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:49] [DEBUG] Creating main window
-[2026-01-21 09:50:49] [DEBUG] Window position randomized to (294, 73)
-[2026-01-21 09:50:49] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:49] [DEBUG] Window position randomized to (1169, 502)
-[2026-01-21 09:50:49] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:49] [DEBUG] Window position randomized to (16, 328)
-[2026-01-21 09:50:49] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:49] [DEBUG] Window position randomized to (1272, 689)
-[2026-01-21 09:50:49] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:49] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:49] [DEBUG] Window position randomized to (749, 193)
-[2026-01-21 09:50:49] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:49] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:49] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:49] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:49] [DEBUG] Window position randomized to (796, 540)
-[2026-01-21 09:50:49] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:49] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:49] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:49] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:49] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:49] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:49] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:49] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:49] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:49] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:50] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:50] [INFO ] === Frontend started ===
-[2026-01-21 09:50:50] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:50] [DEBUG] Creating main window
-[2026-01-21 09:50:50] [INFO ] === Frontend started ===
-[2026-01-21 09:50:50] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:50] [DEBUG] Creating main window
-[2026-01-21 09:50:51] [DEBUG] Window position randomized to (757, 770)
-[2026-01-21 09:50:51] [DEBUG] Window position randomized to (1223, 361)
-[2026-01-21 09:50:51] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:51] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:51] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:51] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:51] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:51] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:51] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:51] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:51] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:51] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:51] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:51] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:52] [INFO ] === Frontend exited ===
-[2026-01-21 09:50:52] [INFO ] === Frontend started ===
-[2026-01-21 09:50:52] [INFO ] === Frontend started ===
-[2026-01-21 09:50:52] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:52] [DEBUG] Loaded configuration from ./config.json
-[2026-01-21 09:50:52] [DEBUG] Creating main window
-[2026-01-21 09:50:52] [DEBUG] Creating main window
-[2026-01-21 09:50:52] [DEBUG] Window position randomized to (365, 308)
-[2026-01-21 09:50:52] [DEBUG] Window position randomized to (75, 758)
-[2026-01-21 09:50:52] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:52] [DEBUG] Loading image from image.png with size 100
-[2026-01-21 09:50:52] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:52] [DEBUG] STREAM b'IHDR' 16 13
-[2026-01-21 09:50:52] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:52] [DEBUG] STREAM b'IDAT' 41 4096
-[2026-01-21 09:50:52] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:52] [DEBUG] STREAM b'IDAT' 222803 6
-[2026-01-21 09:50:52] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:52] [INFO ] Image loaded successfully: image.png
-[2026-01-21 09:50:52] [INFO ] Window ready, entering main loop
-[2026-01-21 09:50:52] [INFO ] Window ready, entering main loop
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
-[2026-01-21 09:51:42] [INFO ] === Frontend exited ===
+[2026-02-15 19:34:05] [INFO ] === Frontend started ===
+[2026-02-15 19:34:05] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:34:05] [DEBUG] Creating main window
+[2026-02-15 19:34:06] [DEBUG] Window position randomized to (770, 711)
+[2026-02-15 19:34:06] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:34:06] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:34:06] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:34:06] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:34:06] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:34:06] [INFO ] Window ready, entering main loop
+[2026-02-15 19:45:56] [INFO ] === Frontend started ===
+[2026-02-15 19:45:56] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:45:56] [DEBUG] Creating main window
+[2026-02-15 19:45:57] [DEBUG] Window position randomized to (243, 127)
+[2026-02-15 19:45:57] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:45:57] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:45:57] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:45:57] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:45:57] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:45:57] [INFO ] Window ready, entering main loop
+[2026-02-15 19:45:58] [INFO ] === Frontend exited ===
+[2026-02-15 19:45:58] [INFO ] === Frontend started ===
+[2026-02-15 19:45:58] [INFO ] === Frontend started ===
+[2026-02-15 19:45:58] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:45:58] [DEBUG] Creating main window
+[2026-02-15 19:45:58] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:45:58] [DEBUG] Creating main window
+[2026-02-15 19:45:58] [DEBUG] Window position randomized to (679, 584)
+[2026-02-15 19:45:58] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:45:58] [DEBUG] Window position randomized to (720, 281)
+[2026-02-15 19:45:58] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:45:58] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:45:58] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:45:58] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:45:58] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:45:58] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:45:58] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:45:58] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:45:58] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:45:58] [INFO ] Window ready, entering main loop
+[2026-02-15 19:45:58] [INFO ] Window ready, entering main loop
+[2026-02-15 19:53:06] [INFO ] === Frontend started ===
+[2026-02-15 19:53:06] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:53:06] [DEBUG] Creating main window
+[2026-02-15 19:53:07] [DEBUG] Window position randomized to (1223, 145)
+[2026-02-15 19:53:07] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:53:07] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:53:07] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:53:07] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:53:07] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:53:07] [INFO ] Window ready, entering main loop
+[2026-02-15 19:53:08] [INFO ] === Frontend exited ===
+[2026-02-15 19:53:08] [INFO ] === Frontend started ===
+[2026-02-15 19:53:08] [INFO ] === Frontend started ===
+[2026-02-15 19:53:08] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:53:08] [DEBUG] Creating main window
+[2026-02-15 19:53:08] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:53:08] [DEBUG] Creating main window
+[2026-02-15 19:53:08] [DEBUG] Window position randomized to (521, 748)
+[2026-02-15 19:53:08] [DEBUG] Window position randomized to (266, 145)
+[2026-02-15 19:53:08] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:53:08] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:53:08] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:53:08] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:53:08] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:53:08] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:53:08] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:53:08] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:53:08] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:53:08] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:53:08] [INFO ] Window ready, entering main loop
+[2026-02-15 19:53:08] [INFO ] Window ready, entering main loop
+[2026-02-15 19:53:20] [INFO ] === Frontend exited ===
+[2026-02-15 19:53:20] [INFO ] === Frontend started ===
+[2026-02-15 19:53:20] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:53:20] [DEBUG] Creating main window
+[2026-02-15 19:53:20] [INFO ] === Frontend started ===
+[2026-02-15 19:53:20] [DEBUG] Loaded configuration from ./config.json
+[2026-02-15 19:53:20] [DEBUG] Creating main window
+[2026-02-15 19:53:20] [DEBUG] Window position randomized to (186, 748)
+[2026-02-15 19:53:20] [DEBUG] Window position randomized to (75, 362)
+[2026-02-15 19:53:20] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:53:20] [DEBUG] Loading image from image.png with size 100
+[2026-02-15 19:53:20] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:53:20] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:53:20] [DEBUG] STREAM b'IHDR' 16 13
+[2026-02-15 19:53:20] [DEBUG] STREAM b'IDAT' 41 4096
+[2026-02-15 19:53:20] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:53:20] [DEBUG] STREAM b'IDAT' 222803 6
+[2026-02-15 19:53:20] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:53:20] [INFO ] Image loaded successfully: image.png
+[2026-02-15 19:53:20] [INFO ] Window ready, entering main loop
+[2026-02-15 19:53:20] [INFO ] Window ready, entering main loop
+[2026-02-15 19:53:35] [INFO ] === Frontend exited ===
+[2026-02-15 19:53:35] [INFO ] === Frontend exited ===
+[2026-02-15 19:53:35] [INFO ] === Frontend exited ===

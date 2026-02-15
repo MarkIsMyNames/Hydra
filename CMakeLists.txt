@@ -1,9 +1,7 @@
-cmake_minimum_required(VERSION 4.1)
-project(Hydra C)
+cmake_minimum_required(VERSION 3.10)
+project(hydra C)
 
-set(CMAKE_C_STANDARD 11)
+set(CMAKE_C_STANDARD 23)
 
-add_executable(Hydra
-        start_hydra.c)
-
-target_link_libraries(Hydra pthread)
+add_executable(start_hydra start_hydra.c)
+target_link_libraries(start_hydra pthread)

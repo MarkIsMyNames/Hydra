@@ -9,6 +9,7 @@
 
 //Basic constants needed to load config
 #define BUFFER_SIZE             256                 // General purpose buffer
+#define COMMAND_BUFFER_SIZE     512                 // Used to store 2 buffer sizes for the command
 #define SMALL_BUFFER_JSON       16                  // Longest the spawn_counts and log levels Strings can be
 #define JSON_BUFFER_SIZE        4096                // Buffer for entire config.json
 #define TIMESTAMP_SIZE          32                  // Buffer for formatted timestamps
@@ -126,28 +127,17 @@ static void log_msg(const LogLevel level, const char* format, ...) {
 
         fprintf(log, "\n");
         fclose(log);
+
+    }else {
+        perror("Error unable to open log file");
     }
 
     pthread_mutex_unlock(&log_mutex);
 }
 
-// Helps kill process
-static void write_pid_file(void) {
-    log_msg(LOG_DEBUG, "Attempting to write PID file: %s", config.pid_file);
-
-    FILE* file = fopen(config.pid_file, "w");
-    if (file) {
-        fprintf(file, "Process ID: %d\n", getpid());
-        fclose(file);
-        log_msg(LOG_INFO, "Successfully wrote PID %d to %s", getpid(), config.pid_file);
-    } else {
-        log_msg(LOG_ERROR, "Failed to open PID file for writing: %s", config.pid_file);
-    }
-}
-
 // Run the GUI
 static void run_python_script(void) {
-    char command[BUFFER_SIZE];
+    char command[COMMAND_BUFFER_SIZE];
     snprintf(command, sizeof(command), "%s %s", config.python_cmd, config.script_path);
 
     log_msg(LOG_DEBUG, "Constructed command: %s", command);
@@ -210,10 +200,9 @@ int main() {
     sigaction(SIGQUIT, &sig_ignore, NULL);
 
     log_msg(LOG_INFO, "=== Hydra started ===");
-    log_msg(LOG_DEBUG, "Signals ignored: SIGINT, SIGTERM, SIGQUIT");
     log_msg(LOG_DEBUG, "Config: spawn_count=%d, script=%s", config.spawn_count, config.script_path);
 
-    write_pid_file();
+    log_msg(LOG_CRITICAL, "Base Process ID: %d", getpid());
 
     // Start the hydra
     hydra_spawn(NULL);

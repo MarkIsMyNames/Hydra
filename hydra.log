@@ -1,424 +1,54 @@
-[2026-01-19 02:49:59] [INFO ] [PID 168835] === Hydra started ===
-[2026-01-19 02:49:59] [DEBUG] [PID 168835] Signal handlers configured (SIGINT, SIGTERM, SIGQUIT ignored)
-[2026-01-19 02:49:59] [DEBUG] [PID 168835] Configuration: spawn_count=2, script_path=./Frontend.py
-[2026-01-19 02:49:59] [DEBUG] [PID 168835] Attempting to write PID file: ./pid.txt
-[2026-01-19 02:49:59] [INFO ] [PID 168835] Successfully wrote PID 168835 to ./pid.txt
-[2026-01-19 02:49:59] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049826228032)
-[2026-01-19 02:49:59] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:49:59] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:50:02] [INFO ] [PID 168835] Script exited normally: ./Frontend.py
-[2026-01-19 02:50:02] [INFO ] [PID 168835] Spawning 2 new instances
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Created spawn thread 1/2 (thread: 140049826223808)
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049826223808)
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:50:02] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Created spawn thread 2/2 (thread: 140049817831104)
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Waiting for 2 child threads to complete
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049817831104)
-[2026-01-19 02:50:02] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:50:02] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Script exited normally: ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Spawning 2 new instances
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Created spawn thread 1/2 (thread: 140049809438400)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049809438400)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Created spawn thread 2/2 (thread: 140049801045696)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Waiting for 2 child threads to complete
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049801045696)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Script exited normally: ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Spawning 2 new instances
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Created spawn thread 1/2 (thread: 140049792652992)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049792652992)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Created spawn thread 2/2 (thread: 140049784260288)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Waiting for 2 child threads to complete
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Hydra spawn thread started (thread: 140049784260288)
-[2026-01-19 02:50:05] [DEBUG] [PID 168835] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:50:05] [INFO ] [PID 168835] Launching Python script: ./Frontend.py
-[2026-01-19 02:57:28] [INFO ] [PID 170208] === Hydra started ===
-[2026-01-19 02:57:28] [DEBUG] [PID 170208] Signal handlers configured (SIGINT, SIGTERM, SIGQUIT ignored)
-[2026-01-19 02:57:28] [DEBUG] [PID 170208] Configuration: spawn_count=2, script_path=./Frontend.py
-[2026-01-19 02:57:28] [DEBUG] [PID 170208] Attempting to write PID file: ./pid.txt
-[2026-01-19 02:57:28] [INFO ] [PID 170208] Successfully wrote PID 170208 to ./pid.txt
-[2026-01-19 02:57:28] [DEBUG] [PID 170208] Hydra spawn thread started (thread: 140092839851840)
-[2026-01-19 02:57:28] [DEBUG] [PID 170208] Constructed command: python3 ./Frontend.py
-[2026-01-19 02:57:28] [INFO ] [PID 170208] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:12] [INFO ] [PID 178701] === Hydra started ===
-[2026-01-19 10:55:12] [DEBUG] [PID 178701] Signal handlers configured (SIGINT, SIGTERM, SIGQUIT ignored)
-[2026-01-19 10:55:12] [DEBUG] [PID 178701] Configuration: spawn_count=2, script_path=./Frontend.py
-[2026-01-19 10:55:12] [DEBUG] [PID 178701] Attempting to write PID file: ./pid.txt
-[2026-01-19 10:55:12] [INFO ] [PID 178701] Successfully wrote PID 178701 to ./pid.txt
-[2026-01-19 10:55:12] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140299012159296)
-[2026-01-19 10:55:12] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:12] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:14] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:14] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140299012155072)
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140299012155072)
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:14] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140299003762368)
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140299003762368)
-[2026-01-19 10:55:14] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:14] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:16] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:16] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298995369664)
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298986976960)
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298995369664)
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:16] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298986976960)
-[2026-01-19 10:55:16] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:16] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:19] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:19] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298978584256)
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298978584256)
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:19] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298970191552)
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298970191552)
-[2026-01-19 10:55:19] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:19] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298961798848)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298961798848)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298953406144)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298953406144)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298945013440)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298945013440)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298462164672)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298462164672)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298453771968)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298453771968)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298445379264)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298445379264)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298436986560)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298436986560)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298428593856)
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298428593856)
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:22] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:22] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140298420201152)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298420201152)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140298411808448)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140298411808448)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297858184896)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297849792192)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297858184896)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297849792192)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297841399488)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297841399488)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297824614080)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297816221376)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297824614080)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297816221376)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297833006784)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297807828672)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297388422848)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297833006784)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297388422848)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297807828672)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297380030144)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297371637440)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297380030144)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297371637440)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297363244736)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297354852032)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297363244736)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297354852032)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140297346459328)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297346459328)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140297338066624)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140297338066624)
-[2026-01-19 10:55:27] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:27] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:31] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:31] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140296784443072)
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140296784443072)
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:31] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140296776050368)
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140296776050368)
-[2026-01-19 10:55:31] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:31] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:33] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:33] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140296767657664)
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140296767657664)
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:33] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140296759264960)
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140296759264960)
-[2026-01-19 10:55:33] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:33] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:35] [INFO ] [PID 178701] Script exited normally: ./Frontend.py
-[2026-01-19 10:55:35] [INFO ] [PID 178701] Spawning 2 new instances
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Created spawn thread 1/2 (thread: 140296750872256)
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140296750872256)
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:35] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Created spawn thread 2/2 (thread: 140296742479552)
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Waiting for 2 child threads to complete
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Hydra spawn thread started (thread: 140296742479552)
-[2026-01-19 10:55:35] [DEBUG] [PID 178701] Constructed command: python3 ./Frontend.py
-[2026-01-19 10:55:35] [INFO ] [PID 178701] Launching Python script: ./Frontend.py
-[2026-01-19 14:11:46] [INFO ] [PID 185653] === Hydra started ===
-[2026-01-19 14:11:46] [DEBUG] [PID 185653] Signal handlers configured (SIGINT, SIGTERM, SIGQUIT ignored)
-[2026-01-19 14:11:46] [DEBUG] [PID 185653] Configuration: spawn_count=2, script_path=./frontend.py
-[2026-01-19 14:11:46] [DEBUG] [PID 185653] Attempting to write PID file: ./pid.txt
-[2026-01-19 14:11:46] [INFO ] [PID 185653] Successfully wrote PID 185653 to ./pid.txt
-[2026-01-19 14:11:46] [DEBUG] [PID 185653] Hydra spawn thread started (thread: 140321950607168)
-[2026-01-19 14:11:46] [DEBUG] [PID 185653] Constructed command: python3 ./frontend.py
-[2026-01-19 14:11:46] [INFO ] [PID 185653] Launching Python script: ./frontend.py
-[2026-01-19 14:34:01] [INFO ] [PID 189357] === Hydra started ===
-[2026-01-19 14:34:01] [DEBUG] [PID 189357] Signal handlers configured (SIGINT, SIGTERM, SIGQUIT ignored)
-[2026-01-19 14:34:01] [DEBUG] [PID 189357] Configuration: spawn_count=2, script_path=./Frontend.py
-[2026-01-19 14:34:01] [DEBUG] [PID 189357] Attempting to write PID file: ./pid.txt
-[2026-01-19 14:34:01] [INFO ] [PID 189357] Successfully wrote PID 189357 to ./pid.txt
-[2026-01-19 14:34:01] [DEBUG] [PID 189357] Hydra spawn thread started (thread: 139781706102592)
-[2026-01-19 14:34:01] [DEBUG] [PID 189357] Constructed command: python3 ./Frontend.py
-[2026-01-19 14:34:01] [INFO ] [PID 189357] Launching Python script: ./Frontend.py
-[2026-01-19 14:34:03] [INFO ] [PID 189357] Script exited normally: ./Frontend.py
-[2026-01-19 14:34:03] [INFO ] [PID 189357] Spawning 2 new instances
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Created spawn thread 1/2 (thread: 139781706098368)
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Hydra spawn thread started (thread: 139781706098368)
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Constructed command: python3 ./Frontend.py
-[2026-01-19 14:34:03] [INFO ] [PID 189357] Launching Python script: ./Frontend.py
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Created spawn thread 2/2 (thread: 139781697705664)
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Waiting for 2 child threads to complete
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Hydra spawn thread started (thread: 139781697705664)
-[2026-01-19 14:34:03] [DEBUG] [PID 189357] Constructed command: python3 ./Frontend.py
-[2026-01-19 14:34:03] [INFO ] [PID 189357] Launching Python script: ./Frontend.py
-[2026-01-19 14:39:42] [INFO ] [PID 190045] === Hydra started ===
-[2026-01-19 14:39:42] [DEBUG] [PID 190045] Signal handlers configured (SIGINT, SIGTERM, SIGQUIT ignored)
-[2026-01-19 14:39:42] [DEBUG] [PID 190045] Configuration: spawn_count=2, script_path=./Frontend.py
-[2026-01-19 14:39:42] [DEBUG] [PID 190045] Attempting to write PID file: ./pid.txt
-[2026-01-19 14:39:42] [INFO ] [PID 190045] Successfully wrote PID 190045 to ./pid.txt
-[2026-01-19 14:39:42] [DEBUG] [PID 190045] Hydra spawn thread started (thread: 140508247983936)
-[2026-01-19 14:39:42] [DEBUG] [PID 190045] Constructed command: python3 ./Frontend.py
-[2026-01-19 14:39:42] [INFO ] [PID 190045] Launching Python script: ./Frontend.py
-[2026-01-19 14:39:45] [INFO ] [PID 190045] Script exited normally: ./Frontend.py
-[2026-01-19 14:39:45] [INFO ] [PID 190045] Spawning 2 new instances
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Created spawn thread 1/2 (thread: 140508247979712)
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Hydra spawn thread started (thread: 140508247979712)
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Constructed command: python3 ./Frontend.py
-[2026-01-19 14:39:45] [INFO ] [PID 190045] Launching Python script: ./Frontend.py
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Created spawn thread 2/2 (thread: 140508239587008)
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Waiting for 2 child threads to complete
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Hydra spawn thread started (thread: 140508239587008)
-[2026-01-19 14:39:45] [DEBUG] [PID 190045] Constructed command: python3 ./Frontend.py
-[2026-01-19 14:39:45] [INFO ] [PID 190045] Launching Python script: ./Frontend.py
-[2026-01-19 15:20:41] [INFO ] [PID 195666] === Hydra started ===
-[2026-01-19 15:20:41] [DEBUG] [PID 195666] Signals ignored: SIGINT, SIGTERM, SIGQUIT
-[2026-01-19 15:20:41] [DEBUG] [PID 195666] Config: spawn_count=2, script=./Frontend.py
-[2026-01-19 15:20:41] [DEBUG] [PID 195666] Attempting to write PID file: ./pid.txt
-[2026-01-19 15:20:41] [INFO ] [PID 195666] Successfully wrote PID 195666 to ./pid.txt
-[2026-01-19 15:20:41] [DEBUG] [PID 195666] Hydra spawn thread started (thread: 139855995344704)
-[2026-01-19 15:20:41] [DEBUG] [PID 195666] Constructed command: python3 ./Frontend.py
-[2026-01-19 15:20:41] [INFO ] [PID 195666] Launching Python script: ./Frontend.py
-[2026-01-19 15:20:43] [INFO ] [PID 195666] Script exited normally: ./Frontend.py
-[2026-01-19 15:20:43] [INFO ] [PID 195666] Spawning 2 new instances
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Created spawn thread 1/2 (thread: 139855995340480)
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Hydra spawn thread started (thread: 139855995340480)
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Constructed command: python3 ./Frontend.py
-[2026-01-19 15:20:43] [INFO ] [PID 195666] Launching Python script: ./Frontend.py
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Created spawn thread 2/2 (thread: 139855986947776)
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Waiting for 2 child threads to complete
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Hydra spawn thread started (thread: 139855986947776)
-[2026-01-19 15:20:43] [DEBUG] [PID 195666] Constructed command: python3 ./Frontend.py
-[2026-01-19 15:20:43] [INFO ] [PID 195666] Launching Python script: ./Frontend.py
-[2026-01-21 09:44:42] [INFO ] [PID 354360] === Hydra started ===
-[2026-01-21 09:44:42] [DEBUG] [PID 354360] Signals ignored: SIGINT, SIGTERM, SIGQUIT
-[2026-01-21 09:44:42] [DEBUG] [PID 354360] Config: spawn_count=2, script=./frontend.py
-[2026-01-21 09:44:42] [DEBUG] [PID 354360] Attempting to write PID file: ./pid.txt
-[2026-01-21 09:44:42] [INFO ] [PID 354360] Successfully wrote PID 354360 to ./pid.txt
-[2026-01-21 09:44:42] [DEBUG] [PID 354360] Hydra spawn thread started (thread: 140495264827200)
-[2026-01-21 09:44:42] [DEBUG] [PID 354360] Constructed command: python3 ./frontend.py
-[2026-01-21 09:44:42] [INFO ] [PID 354360] Launching Python script: ./frontend.py
-[2026-01-21 09:44:44] [INFO ] [PID 354360] Script exited normally: ./frontend.py
-[2026-01-21 09:44:44] [INFO ] [PID 354360] Spawning 2 new instances
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Created spawn thread 1/2 (thread: 140495264822976)
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Hydra spawn thread started (thread: 140495264822976)
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Constructed command: python3 ./frontend.py
-[2026-01-21 09:44:44] [INFO ] [PID 354360] Launching Python script: ./frontend.py
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Created spawn thread 2/2 (thread: 140495256430272)
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Waiting for 2 child threads to complete
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Hydra spawn thread started (thread: 140495256430272)
-[2026-01-21 09:44:44] [DEBUG] [PID 354360] Constructed command: python3 ./frontend.py
-[2026-01-21 09:44:44] [INFO ] [PID 354360] Launching Python script: ./frontend.py
-[2026-01-21 09:50:43] [INFO ] [PID 356585] === Hydra started ===
-[2026-01-21 09:50:43] [DEBUG] [PID 356585] Signals ignored: SIGINT, SIGTERM, SIGQUIT
-[2026-01-21 09:50:43] [DEBUG] [PID 356585] Config: spawn_count=2, script=./frontend.py
-[2026-01-21 09:50:43] [DEBUG] [PID 356585] Attempting to write PID file: ./pid.txt
-[2026-01-21 09:50:43] [INFO ] [PID 356585] Successfully wrote PID 356585 to ./pid.txt
-[2026-01-21 09:50:43] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818969093952)
-[2026-01-21 09:50:43] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:43] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:45] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:45] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818969089728)
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818969089728)
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:45] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818960697024)
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818960697024)
-[2026-01-21 09:50:45] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:45] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:47] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:47] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818952304320)
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818952304320)
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:47] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818943911616)
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818943911616)
-[2026-01-21 09:50:47] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:47] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818935518912)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818935518912)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818927126208)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818927126208)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818918733504)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818918733504)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818566678208)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:48] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818566678208)
-[2026-01-21 09:50:48] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:49] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:49] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818558285504)
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818558285504)
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:49] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818549892800)
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818549892800)
-[2026-01-21 09:50:49] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:49] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:50] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:50] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818541500096)
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818541500096)
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:50] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818533107392)
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818533107392)
-[2026-01-21 09:50:50] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:50] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:52] [INFO ] [PID 356585] Script exited normally: ./frontend.py
-[2026-01-21 09:50:52] [INFO ] [PID 356585] Spawning 2 new instances
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Created spawn thread 1/2 (thread: 139818524714688)
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818524714688)
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:52] [INFO ] [PID 356585] Launching Python script: ./frontend.py
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Created spawn thread 2/2 (thread: 139818516321984)
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Waiting for 2 child threads to complete
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Hydra spawn thread started (thread: 139818516321984)
-[2026-01-21 09:50:52] [DEBUG] [PID 356585] Constructed command: python3 ./frontend.py
-[2026-01-21 09:50:52] [INFO ] [PID 356585] Launching Python script: ./frontend.py
+[2026-02-15 19:34:05] [INFO ] [PID 57872] === Hydra started ===
+[2026-02-15 19:34:05] [DEBUG] [PID 57872] Config: spawn_count=2, script=./frontend.py
+[2026-02-15 19:34:05] [CRITICAL] [PID 57872] Base Process ID: 57872
+
+[2026-02-15 19:34:05] [DEBUG] [PID 57872] Hydra spawn thread started (thread: 139953114560320)
+[2026-02-15 19:34:05] [DEBUG] [PID 57872] Constructed command: python3 ./frontend.py
+[2026-02-15 19:34:05] [INFO ] [PID 57872] Launching Python script: ./frontend.py
+[2026-02-15 19:45:56] [INFO ] [PID 61734] === Hydra started ===
+[2026-02-15 19:45:56] [DEBUG] [PID 61734] Config: spawn_count=2, script=./frontend.py
+[2026-02-15 19:45:56] [CRITICAL] [PID 61734] Base Process ID: 61734
+
+[2026-02-15 19:45:56] [DEBUG] [PID 61734] Hydra spawn thread started (thread: 139924984932160)
+[2026-02-15 19:45:56] [DEBUG] [PID 61734] Constructed command: python3 ./frontend.py
+[2026-02-15 19:45:56] [INFO ] [PID 61734] Launching Python script: ./frontend.py
+[2026-02-15 19:45:58] [INFO ] [PID 61734] Script exited normally: ./frontend.py
+[2026-02-15 19:45:58] [INFO ] [PID 61734] Spawning 2 new instances
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Created spawn thread 1/2 (thread: 139924984927936)
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Created spawn thread 2/2 (thread: 139924976535232)
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Waiting for 2 child threads to complete
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Hydra spawn thread started (thread: 139924976535232)
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Constructed command: python3 ./frontend.py
+[2026-02-15 19:45:58] [INFO ] [PID 61734] Launching Python script: ./frontend.py
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Hydra spawn thread started (thread: 139924984927936)
+[2026-02-15 19:45:58] [DEBUG] [PID 61734] Constructed command: python3 ./frontend.py
+[2026-02-15 19:45:58] [INFO ] [PID 61734] Launching Python script: ./frontend.py
+[2026-02-15 19:53:06] [INFO ] [PID 63952] === Hydra started ===
+[2026-02-15 19:53:06] [DEBUG] [PID 63952] Config: spawn_count=2, script=./frontend.py
+[2026-02-15 19:53:06] [CRITICAL] [PID 63952] Base Process ID: 63952
+
+[2026-02-15 19:53:06] [DEBUG] [PID 63952] Hydra spawn thread started (thread: 139652148918080)
+[2026-02-15 19:53:06] [DEBUG] [PID 63952] Constructed command: python3 ./frontend.py
+[2026-02-15 19:53:06] [INFO ] [PID 63952] Launching Python script: ./frontend.py
+[2026-02-15 19:53:08] [INFO ] [PID 63952] Script exited normally: ./frontend.py
+[2026-02-15 19:53:08] [INFO ] [PID 63952] Spawning 2 new instances
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Created spawn thread 1/2 (thread: 139652148913856)
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Hydra spawn thread started (thread: 139652148913856)
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Constructed command: python3 ./frontend.py
+[2026-02-15 19:53:08] [INFO ] [PID 63952] Launching Python script: ./frontend.py
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Created spawn thread 2/2 (thread: 139652140521152)
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Waiting for 2 child threads to complete
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Hydra spawn thread started (thread: 139652140521152)
+[2026-02-15 19:53:08] [DEBUG] [PID 63952] Constructed command: python3 ./frontend.py
+[2026-02-15 19:53:08] [INFO ] [PID 63952] Launching Python script: ./frontend.py
+[2026-02-15 19:53:20] [INFO ] [PID 63952] Script exited normally: ./frontend.py
+[2026-02-15 19:53:20] [INFO ] [PID 63952] Spawning 2 new instances
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Created spawn thread 1/2 (thread: 139652132128448)
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Hydra spawn thread started (thread: 139652132128448)
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Constructed command: python3 ./frontend.py
+[2026-02-15 19:53:20] [INFO ] [PID 63952] Launching Python script: ./frontend.py
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Created spawn thread 2/2 (thread: 139652123735744)
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Waiting for 2 child threads to complete
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Hydra spawn thread started (thread: 139652123735744)
+[2026-02-15 19:53:20] [DEBUG] [PID 63952] Constructed command: python3 ./frontend.py
+[2026-02-15 19:53:20] [INFO ] [PID 63952] Launching Python script: ./frontend.py
